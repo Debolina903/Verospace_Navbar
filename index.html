@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Verospace</title>
+    <link
+      rel="shortcut icon"
+      href="./assets/verospace-favicon.png"
+      type="image/x-icon"
+    />
+    <!-- Swiper CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+    <!-- font awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- AOS link -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Header Section -->
+    <header>
+      <div class="container">
+        <nav>
+          <div class="nav-links">
+            <ul>
+              <li><a href="./index.html">Home</a></li>
+              <li><a href="./about.html">About us</a></li>
+              <li><a href="./properties.html">Properties</a></li>
+            </ul>
+          </div>
+          <div class="sm-screen-navbar-brand">
+            <a href="./index.html"
+              ><img src="./assets/verospace-logo.png" alt="verospace-logo"
+            /></a>
+          </div>
+          <div class="ham">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="nav-right">
+            <div class="navbar-brand">
+              <a href="./index.html"
+                ><img src="./assets/verospace-logo.png" alt="verospace-logo"
+              /></a>
+            </div>
+            <ul class="smscreen-nav-links">
+              <li><a href="./index.html">Home</a></li>
+              <li><a href="./about.html">About us</a></li>
+              <li><a href="./properties.html">Properties</a></li>
+            </ul>
+            <div class="nav-btn">
+              <a class="contact-us" href="./contact.html">Contact us</a>
+              <button type="button" id="openModal" class="login">LOGIN</button>
+              
+              <div class="modal-overlay" id="modalOverlay">
+                <div class="modal">
+                  <div class="login-container">
+                    <h2>User Login</h2>
+                    <p class="login-subtitle">
+                      Hey, enter your detail to get login<br />to your account
+                    </p>
+
+                    <form action="/">
+                      <input
+                        type="text"
+                        name="name"
+                        id="name"
+                        placeholder="username"
+                        aria-label="Username"
+                        required
+                      />
+                      <input
+                        type="password"
+                        name="password"
+                        id="password"
+                        placeholder="password"
+                        aria-label="password"
+                        required
+                      />
+                      <div class="forgot-password">
+                        <a href="#">Forgot password?</a>
+                      </div>
+                      <button type="submit">Login</button>
+                    </form>
+
+                    <p class="create-account">
+                      You don’t have an account?
+                      <a href="#">Create an account</a>
+                    </p>
+                    <button type="button" id="closeModal">Close</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Banner Section -->
+
+    <section class="banner-section">
+      <div class="banner-wrapper">
+        <div class="container">
+          <div class="banner-content">
+            <h1 data-aos="fade-up" data-aos-duration="1000">
+              Perfect Platform For Buying Or Renting
+              <span> Houses, Flats, And Villas</span>
+            </h1>
+            <p>Search thousands of homes. Find the one that fits you.</p>
+          </div>
+          <form action="#" class="sm-banner-div">
+            <div class="sm-banner-div1">
+              <div class="custom-dropdown">
+                <div class="sm-banner-div-img">
+                  <img src="./assets/rent.png" alt="property type" />
+                </div>
+                <label for="property" hidden>Select Property Type</label>
+                <select name="property" id="property" class="dropdown-menu">
+                  <option value="rent" selected>Rent</option>
+                  <option value="buy">Buy</option>
+                  <option value="lease">Lease</option>
+                </select>
+              </div>
+              <div class="custom-dropdown">
+                <div class="sm-banner-div-img">
+                  <img src="./assets/usd.png" alt="currency type" />
+                </div>
+                <label for="currency" hidden>Select Currency Type</label>
+                <select name="currency" id="currency" class="dropdown-menu">
+                  <option value="USD" selected>USD</option>
+                  <option value="INR">INR</option>
+                  <option value="EUR">EUR</option>
+                </select>
+              </div>
+            </div>
+            <div class="sm-banner-div2">
+              <input
+                type="text"
+                name="location"
+                id="location"
+                placeholder="Your desired location goes here"
+                aria-label="location"
+              />
+              <p class="price">Price Range</p>
+              <div class="range-container">
+                <div class="slider">
+                  <div class="progress"></div>
+                </div>
+                <input
+                  type="range"
+                  id="min-range"
+                  name="min-price"
+                  aria-label="Minimum price"
+                  min="0"
+                  max="20000"
+                  value="5000"
+                  step="1"
+                />
+                <input
+                  type="range"
+                  id="max-range"
+                  name="max-price"
+                  aria-label="Maximum price"
+                  min="0"
+                  max="20000"
+                  value="15000"
+                  step="1"
+                />
+                <div class="price-bubble" id="min-bubble">$5,000</div>
+                <div class="price-bubble" id="max-bubble">$15,000</div>
+              </div>
+            </div>
+
+            <div class="sm-banner-div3">
+              <div class="custom-dropdown">
+                <div class="sm-banner-div-img">
+                  <img src="./assets/house.png" alt="house type" />
+                </div>
+                <label for="house" hidden>Select House Type</label>
+                <select name="house" id="house" class="dropdown-menu">
+                  <option value="house" selected>House</option>
+                  <option value="apartment">Apartment</option>
+                  <option value="villa">Villa</option>
+                  <option value="residential">Residential</option>
+                  <option value="commercial">Commercial</option>
+                  <option value="warehouse">Warehouse</option>
+                </select>
+              </div>
+
+              <div class="custom-dropdown">
+                <div class="sm-banner-div-img">
+                  <img src="./assets/rooms.png" alt="rooms type" />
+                </div>
+                <label for="room" hidden>Select No Of Rooms</label>
+                <select name="room" id="room" class="dropdown-menu">
+                  <option value="1room">1 room</option>
+                  <option value="2rooms" selected>2 Rooms</option>
+                  <option value="3rooms">3 Rooms</option>
+                  <option value="4+rooms">4+ Rooms</option>
+                </select>
+              </div>
+            </div>
+
+            <span class="divider"></span>
+
+            <div class="sm-banner-div4">
+              <button class="search-btn" type="submit">Search</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Apartment Types Section -->
+
+    <section class="apartment-types-section">
+      <div class="container">
+        <h2 class="subheading">Explore Apartment Types</h2>
+        <div class="row">
+          <div class="col-5">
+            <div
+              class="apartment-types-card"
+              data-aos="flip-left"
+              data-aos-duration="1000"
+            >
+              <div class="apartment-img">
+                <img src="./assets/commercial.png" alt="commercial" />
+              </div>
+              <h3>Commercial</h3>
+              <p>6 properties</p>
+            </div>
+          </div>
+          <div class="col-5">
+            <div
+              class="apartment-types-card"
+              data-aos="flip-right"
+              data-aos-duration="1000"
+            >
+              <div class="apartment-img">
+                <img src="./assets/residential.png" alt="residential" />
+              </div>
+              <h3>Residential</h3>
+              <p>6 properties</p>
+            </div>
+          </div>
+          <div class="col-5">
+            <div
+              class="apartment-types-card"
+              data-aos="flip-left"
+              data-aos-duration="1000"
+            >
+              <div class="apartment-img">
+                <img src="./assets/villa.png" alt="villa" />
+              </div>
+              <h3>Villa</h3>
+              <p>6 properties</p>
+            </div>
+          </div>
+          <div class="col-5">
+            <div
+              class="apartment-types-card"
+              data-aos="flip-right"
+              data-aos-duration="1000"
+            >
+              <div class="apartment-img">
+                <img src="./assets/apartment.png" alt="apartment" />
+              </div>
+              <h3>Apartment</h3>
+              <p>6 properties</p>
+            </div>
+          </div>
+          <div class="col-5">
+            <div
+              class="apartment-types-card"
+              data-aos="flip-left"
+              data-aos-duration="1000"
+            >
+              <div class="apartment-img">
+                <img src="./assets/warehouse.png" alt="warehouse" />
+              </div>
+              <h3>Warehouse</h3>
+              <p>6 properties</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+
+    <section class="about-us-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-1">
+            <div
+              class="about-us-img"
+              data-aos="fade-up-right"
+              data-aos-duration="1000"
+            >
+              <img src="./assets/about-us-img-1.png" alt="about-us-img-1" />
+              <div class="small-about-us-img">
+                <img src="./assets/about-us-img-2.png" alt="about-us-img-2" />
+              </div>
+            </div>
+          </div>
+          <div class="col-2">
+            <div class="about-us-content content">
+              <p class="subtitle">About Us</p>
+              <h2 class="subheading">
+                Welcome To VeroSpace, Your Trusted Real Estate Expert.
+              </h2>
+              <p class="description">
+                We believe real estate is more than transactions—it’s about
+                people, relationships, and the moments that turn a house into a
+                home. That’s why we’re here to support you like a trusted
+                friend, every step of the way.
+              </p>
+              <div class="main-icon-div">
+                <div class="icon">
+                  <div class="icon-img">
+                    <img src="./assets/icon1.png" alt="icon1" />
+                  </div>
+                  <div class="icon-content">
+                    <p
+                      class="icon-heading count-up icon-heading"
+                      data-target="15000"
+                    >
+                      0
+                    </p>
+                    <p class="icon-description">Trusted Customer</p>
+                  </div>
+                </div>
+                <div class="icon">
+                  <div class="icon-img">
+                    <img src="./assets/icon2.png" alt="icon2" />
+                  </div>
+                  <div class="icon-content">
+                    <p
+                      class="icon-heading count-up icon-heading"
+                      data-target="20000"
+                    >
+                      0
+                    </p>
+                    <p class="icon-description">Houses Sold</p>
+                  </div>
+                </div>
+                <div class="icon">
+                  <div class="icon-img">
+                    <img src="./assets/icon3.png" alt="icon3" />
+                  </div>
+                  <div class="icon-content">
+                    <p
+                      class="icon-heading count-up icon-heading"
+                      data-target="75000"
+                    >
+                      0
+                    </p>
+                    <p class="icon-description">Property Listed</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newly Listed Properties section -->
+
+    <section class="newproperties-section">
+      <div class="properties-wrapper">
+        <div class="container">
+          <div class="newproperty-content">
+            <div class="newproperty-content-header">
+              <p class="subtitle">Recently Added</p>
+              <h2 class="subheading">Explore Our Newly Listed Properties</h2>
+            </div>
+            <div class="all-listing-btn">
+              <a href="#">ALL LISTING</a>
+            </div>
+          </div>
+          <div class="row">
+            <div class="properties-section-cards swiper properties-swiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <div
+                    class="properties-section-card"
+                    data-aos="flip-left"
+                    data-aos-duration="1500"
+                  >
+                    <div class="property-section-card-img">
+                      <img src="./assets/listed-properties1.png" alt="listed-properties1" />
+                    </div>
+                    <div class="txt-overlay">
+                      <div class="txt-overlay-row1">
+                        <h3>Sobha Heartland Villa</h3>
+                        <div class="rating">
+                          <div class="rating-icon">
+                            <img src="./assets/property-stars.png" alt="property-stars" />
+                          </div>
+                          <span>4.8</span>
+                        </div>
+                      </div>
+                      <div class="txt-overlay-row2">
+                        <div class="location">
+                          <div class="location-icon">
+                            <img src="./assets/location.png" alt="location" />
+                          </div>
+                          <span>Berlin, Germany</span>
+                        </div>
+                        <a href="#" class="detail-btn">Detail</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div
+                    class="properties-section-card"
+                    data-aos="flip-right"
+                    data-aos-duration="1500"
+                  >
+                    <div class="property-section-card-img">
+                      <img src="./assets/listed-properties2.png" alt="listed-properties2" />
+                    </div>
+                    <div class="txt-overlay">
+                      <div class="txt-overlay-row1">
+                        <h3>Hillside Haven</h3>
+                        <div class="rating">
+                          <div class="rating-icon">
+                            <img src="./assets/property-stars.png" alt="property-stars" />
+                          </div>
+                          <span>4.8</span>
+                        </div>
+                      </div>
+                      <div class="txt-overlay-row2">
+                        <div class="location">
+                          <div class="location-icon">
+                            <img src="./assets/location.png" alt="location" />
+                          </div>
+                          <span>Genoa, Italy</span>
+                        </div>
+                        <a href="#" class="detail-btn">Detail</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div
+                    class="properties-section-card"
+                    data-aos="flip-left"
+                    data-aos-duration="1500"
+                  >
+                    <div class="property-section-card-img">
+                      <img src="./assets/listed-properties3.png" alt="listed-properties3" />
+                    </div>
+                    <div class="txt-overlay">
+                      <div class="txt-overlay-row1">
+                        <h3>Island Paradise Villa</h3>
+                        <div class="rating">
+                          <div class="rating-icon">
+                            <img src="./assets/property-stars.png" alt="property-stars" />
+                          </div>
+                          <span>4.8</span>
+                        </div>
+                      </div>
+                      <div class="txt-overlay-row2">
+                        <div class="location">
+                          <div class="location-icon">
+                            <img src="./assets/location.png" alt="location" />
+                          </div>
+                          <span>Paris, France</span>
+                        </div>
+                        <a href="#" class="detail-btn">Detail</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div
+                    class="properties-section-card"
+                    data-aos="flip-right"
+                    data-aos-duration="1500"
+                  >
+                    <div class="property-section-card-img">
+                      <img src="./assets/listed-properties4.png" alt="listed-properties4" />
+                    </div>
+                    <div class="txt-overlay">
+                      <div class="txt-overlay-row1">
+                        <h3>Emerald Coast Manor</h3>
+                        <div class="rating">
+                          <div class="rating-icon">
+                            <img src="./assets/property-stars.png" alt="property-stars" />
+                          </div>
+                          <span>4.8</span>
+                        </div>
+                      </div>
+                      <div class="txt-overlay-row2">
+                        <div class="location">
+                          <div class="location-icon">
+                            <img src="./assets/location.png" alt="location" />
+                          </div>
+                          <span>Lyon, France</span>
+                        </div>
+                        <a href="#" class="detail-btn">Detail</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div
+                    class="properties-section-card"
+                    data-aos="flip-left"
+                    data-aos-duration="1500"
+                  >
+                    <div class="property-section-card-img">
+                      <img src="./assets/listed-properties1.png" alt="listed-properties1" />
+                    </div>
+                    <div class="txt-overlay">
+                      <div class="txt-overlay-row1">
+                        <h3>Sobha Heartland Villa</h3>
+                        <div class="rating">
+                          <div class="rating-icon">
+                            <img src="./assets/property-stars.png" alt="property-stars" />
+                          </div>
+                          <span>4.8</span>
+                        </div>
+                      </div>
+                      <div class="txt-overlay-row2">
+                        <div class="location">
+                          <div class="location-icon">
+                            <img src="./assets/location.png" alt="location" />
+                          </div>
+                          <span>Berlin, Germany</span>
+                        </div>
+                        <a href="#" class="detail-btn">Detail</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Other Services Section -->
+
+    <section class="other-services-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-3">
+            <div class="other-services-content content">
+              <p class="subtitle">Other Service</p>
+              <h2 class="subheading">
+                We Make Sell Or Rent Your Property Simple and Profitable.
+              </h2>
+              <p class="description">
+                We are the most respected Realestate company in the industry. We
+                deliver extraordinary facility to the customer.
+              </p>
+              <p class="description">
+                Lorem ipsum dolor sit amet consectetur. Et aliquet sed nibh
+                porttitor lacus. Sodales maecenas aliquam dis neque posuere
+                urna. Sodales
+              </p>
+              <div class="other-services-btn">
+                <a href="#">Submit property</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-4">
+            <div
+              class="other-service-img"
+              data-aos="fade-up-left"
+              data-aos-duration="1500"
+            >
+              <img src="./assets/other-services-img (2).png" alt="other-services-img" />
+              <div class="other-services-small-img">
+                <img src="./assets/other-services-small-img.png" alt="other-services-small-img" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- testimonial Section -->
+
+    <section class="testimonial-section">
+      <div class="testimonials-wrapper">
+        <div class="container">
+          <p class="subtitle">Testimonials</p>
+          <h2 class="subheading">What Our Customer Says</h2>
+          <div class="testimonials-image-container">
+            <div class="swiper testimonials-swiper">
+              <div class="swiper-wrapper">
+                <!-- Slide 1 -->
+                <div class="swiper-slide">
+                  <div class="testimonials1">
+                    <div class="testimonials-image">
+                      <img src="./assets/testimonial-img1.png" alt="testimonial-img1" />
+                    </div>
+                    <div class="testimonial-card">
+                      <p>
+                        Lorem ipsum dolor sit amet consec. Mauris a vitae
+                        commodo neque viverra elementum quam turpis morbi.
+                        Suspendisse orci tristique leo sit eu nunc.
+                      </p>
+                      <span></span>
+                      <div class="author">
+                        <img src="./assets/william.png" class="author-img" />
+                        <div>
+                          <h4>William Jones</h4>
+                          <div class="star-rating">
+                            <span class="star full"></span>
+                            <span class="star full"></span>
+                            <span class="star full"></span>
+                            <span class="star full"></span>
+                            <span class="star empty"></span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="swiper-slide">
+                  <div class="testimonials2">
+                    <div class="testimonials-image">
+                      <img src="./assets/testimonial-img2.png" alt="testimonial-img2" />
+                    </div>
+                    <div class="testimonial-card">
+                      <p>
+                        Lorem ipsum dolor sit amet consec. Mauris a vitae
+                        commodo neque viverra elementum quam turpis morbi.
+                        Suspendisse orci tristique leo sit eu nunc.
+                      </p>
+                      <span></span>
+                      <div class="author">
+                        <img src="./assets/jake.png" class="author-img" />
+                        <div>
+                          <h4>Jake Paul</h4>
+                          <div class="star-rating">
+                            <span class="star full"></span>
+                            <span class="star full"></span>
+                            <span class="star full"></span>
+                            <span class="star full"></span>
+                            <span class="star empty"></span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- Slide 3 -->
+                <div class="swiper-slide">
+                  <div class="testimonials1">
+                    <div class="testimonials-image">
+                      <img src="./assets/testimonial-img1.png" alt="testimonial-img1" />
+                    </div>
+                    <div class="testimonial-card">
+                      <p>
+                        Lorem ipsum dolor sit amet consec. Mauris a vitae
+                        commodo neque viverra elementum quam turpis morbi.
+                        Suspendisse orci tristique leo sit eu nunc.
+                      </p>
+                      <span></span>
+                      <div class="author">
+                        <img src="./assets/william.png" class="author-img" />
+                        <div>
+                          <h4>William Jones</h4>
+                          <div class="star-rating">
+                            <span class="star full"></span>
+                            <span class="star full"></span>
+                            <span class="star full"></span>
+                            <span class="star full"></span>
+                            <span class="star empty"></span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- Slide 4 -->
+                <div class="swiper-slide">
+                  <div class="testimonials2">
+                    <div class="testimonials-image">
+                      <img src="./assets/testimonial-img2.png" alt="testimonial-img2" />
+                    </div>
+                    <div class="testimonial-card">
+                      <p>
+                        Lorem ipsum dolor sit amet consec. Mauris a vitae
+                        commodo neque viverra elementum quam turpis morbi.
+                        Suspendisse orci tristique leo sit eu nunc.
+                      </p>
+                      <span></span>
+                      <div class="author">
+                        <img src="./assets/jake.png" class="author-img" />
+                        <div>
+                          <h4>Jake Paul</h4>
+                          <div class="star-rating">
+                            <span class="star full"></span>
+                            <span class="star full"></span>
+                            <span class="star full"></span>
+                            <span class="star full"></span>
+                            <span class="star empty"></span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- Slide 5 -->
+                <div class="swiper-slide">
+                  <div class="testimonials1">
+                    <div class="testimonials-image">
+                      <img src="./assets/testimonial-img1.png" alt="testimonial-img1" />
+                    </div>
+                    <div class="testimonial-card">
+                      <p>
+                        Lorem ipsum dolor sit amet consec. Mauris a vitae
+                        commodo neque viverra elementum quam turpis morbi.
+                        Suspendisse orci tristique leo sit eu nunc.
+                      </p>
+                      <span></span>
+                      <div class="author">
+                        <img src="./assets/william.png" class="author-img" />
+                        <div>
+                          <h4>William Jones</h4>
+                          <div class="star-rating">
+                            <span class="star full"></span>
+                            <span class="star full"></span>
+                            <span class="star full"></span>
+                            <span class="star full"></span>
+                            <span class="star empty"></span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- Slide 6 -->
+                <div class="swiper-slide">
+                  <div class="testimonials2">
+                    <div class="testimonials-image">
+                      <img src="./assets/testimonial-img2.png" alt="testimonial-img2" />
+                    </div>
+                    <div class="testimonial-card">
+                      <p>
+                        Lorem ipsum dolor sit amet consec. Mauris a vitae
+                        commodo neque viverra elementum quam turpis morbi.
+                        Suspendisse orci tristique leo sit eu nunc.
+                      </p>
+                      <span></span>
+                      <div class="author">
+                        <img src="./assets/jake.png" class="author-img" />
+                        <div>
+                          <h4>Jake Paul</h4>
+                          <div class="star-rating">
+                            <span class="star full"></span>
+                            <span class="star full"></span>
+                            <span class="star full"></span>
+                            <span class="star full"></span>
+                            <span class="star empty"></span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- trusted companies section -->
+    <section class="trusted-companies-section">
+      <div class="container">
+        <h3>Trusted by 200+ Companies</h3>
+        <div class="scroll-wrapper">
+          <div class="trusted-company-logo" style="--i: 1">
+            <img src="./assets/company1.png" alt="company1" />
+          </div>
+          <div class="trusted-company-logo" style="--i: 2">
+            <img src="./assets/company2.png" alt="company2" />
+          </div>
+          <div class="trusted-company-logo" style="--i: 3">
+            <img src="./assets/company3.png" alt="company3" />
+          </div>
+          <div class="trusted-company-logo" style="--i: 4">
+            <img src="./assets/company4.png" alt="company4" />
+          </div>
+          <div class="trusted-company-logo" style="--i: 5">
+            <img src="./assets/company5.png" alt="company5" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- newsletter section -->
+
+    <section class="newsletter-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-6">
+            <div class="newsletter-content">
+              <h2 class="subheading">
+                Newsletter To Get Updated The Latest News
+              </h2>
+            </div>
+          </div>
+          <div class="col-6">
+            <form action="#" class="email">
+              <input
+                type="email"
+                name="email"
+                id="email"
+                placeholder="Enter Your Email"
+                aria-label="Email"
+                required
+              />
+              <button type="submit" class="submit-btn">Subscribe</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+    <hr />
+
+    <!-- footer section -->
+
+    <footer>
+      <div class="container">
+        <div class="row">
+          <div class="footer-div-1">
+            <div class="footer-logo">
+              <a href="./index.html">
+                <img src="./assets/verospace-logo.png" alt="verospace-logo" />
+              </a>
+            </div>
+            <p>
+              Lorem ipsum dolor sit amet consectetur. Pharetra ornare aliquet
+              nunc dui in scelerporttitor. Proin ullamcorper.
+            </p>
+            <div class="social-media-icon">
+              <a class="social-media-icon1" href="#"
+                ><img src="./assets/facebook.png" alt="facebook"
+              /></a>
+              <a class="social-media-icon2" href="#"
+                ><img src="./assets/twitter.png" alt="twitter"
+              /></a>
+              <a class="social-media-icon3" href="#"
+                ><img src="./assets/instagram.png" alt="instagram"
+              /></a>
+              <a class="social-media-icon4" href="#"
+                ><img src="./assets/youtube.png" alt="youtube"
+              /></a>
+            </div>
+          </div>
+          <span class="footer-divider"></span>
+          <div class="footer-div-2">
+            <p class="footer-heading">Useful Links</p>
+            <ul>
+              <li><a href="./index.html">Home</a></li>
+              <li><a href="./about.html">About us</a></li>
+              <li><a href="./properties.html">Properties</a></li>
+              <li><a href="./contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-div-3">
+            <p class="footer-heading">Our Properties</p>
+            <div class="property-images">
+              <div class="property-images1">
+                <a href="./propertydetails.html"
+                  ><img src="./assets/property1.png" alt="property1"
+                /></a>
+                <a href="./propertydetails.html">
+                  <img src="./assets/property2.png" alt="property2"
+                /></a>
+                <a href="./propertydetails.html">
+                  <img src="./assets/property3.png" alt="property3"
+                /></a>
+                <a href="./propertydetails.html">
+                  <img src="./assets/property4.png" alt="property4"
+                /></a>
+              </div>
+              <div class="property-images2">
+                <a href="./propertydetails.html">
+                  <img src="./assets/property5.png" alt="property5"
+                /></a>
+                <a href="./propertydetails.html">
+                  <img src="./assets/property6.png" alt="property6"
+                /></a>
+                <a href="./propertydetails.html">
+                  <img src="./assets/property7.png" alt="property7"
+                /></a>
+                <a href="./propertydetails.html">
+                  <img src="./assets/property8.png" alt="property8"
+                /></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <hr />
+
+    <!-- copyright section -->
+
+    <section class="copyright-section">
+      <div class="container">
+        <div class="row">
+          <a class="copyright-content" href="#">
+            Copyright © 2024 VeroSpace, All rights reserved
+          </a>
+          <div class="terms">
+            <a href="#">Term of Service</a>
+            <a href="#">Privacy Policy</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+      integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script src="./js/index.js"></script>
+  </body>
+  <script>
+    AOS.init();
+  </script>
+</html>

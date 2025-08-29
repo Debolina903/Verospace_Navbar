@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Verospace</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link
+      rel="shortcut icon"
+      href="./assets/verospace-favicon.png"
+      type="image/x-icon"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <!-- AOS link -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Header Section -->
+    <header>
+      <div class="container">
+        <nav>
+          <div class="nav-links">
+            <ul>
+              <li><a href="./index.html">Home</a></li>
+              <li><a href="./about.html">About us</a></li>
+              <li><a href="./properties.html">Properties</a></li>
+            </ul>
+          </div>
+          <div class="sm-screen-navbar-brand">
+            <a href="./index.html"
+              ><img src="./assets/verospace-logo.png" alt="verospace-logo"
+            /></a>
+          </div>
+          <div class="ham"><span></span><span></span><span></span></div>
+          <div class="nav-right">
+            <div class="navbar-brand">
+              <a href="./index.html"
+                ><img src="./assets/verospace-logo.png" alt="verospace-logo"
+              /></a>
+            </div>
+            <ul class="smscreen-nav-links">
+              <li><a href="./index.html">Home</a></li>
+              <li><a href="./about.html">About us</a></li>
+              <li><a href="./properties.html">Properties</a></li>
+            </ul>
+            <div class="nav-btn">
+              <a class="contact-us" href="./contact.html">Contact us</a>
+              <button type="button" id="openModal" class="login">LOGIN</button>
+              <div class="modal-overlay" id="modalOverlay">
+                <div class="modal">
+                  <div class="login-container">
+                    <h2>User Login</h2>
+                    <p class="login-subtitle">
+                      Hey, enter your detail to get login<br />to your account
+                    </p>
+
+                    <form action="/">
+                      <input
+                        type="text"
+                        name="name"
+                        id="name"
+                        placeholder="username"
+                        aria-label="Username"
+                        required
+                      />
+                      <input
+                        type="password"
+                        name="password"
+                        id="password"
+                        placeholder="password"
+                        aria-label="password"
+                        required
+                      />
+                      <div class="forgot-password">
+                        <a href="#">Forgot password?</a>
+                      </div>
+                      <button type="submit">Login</button>
+                    </form>
+
+                    <p class="create-account">
+                      You don’t have an account?
+                      <a href="#">Create an account</a>
+                    </p>
+                    <button type="button" id="closeModal">Close</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!--Hero section -->
+
+    <section class="hero-section">
+      <div class="hero-wrapper">
+        <div class="container">
+          <div class="hero-content">
+            <h1>
+              <span class="letter">A</span>bout <span class="letter">U</span>s
+            </h1>
+            <div class="hero-description">
+              <a href="./index.html">Home</a>
+              <img src="./assets/arrow-right-thin.png" alt="arrow-right" />
+              <a href="./about.html">About Us</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Who We Are Section -->
+
+    <section class="Who-we-are-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-1">
+            <div
+              class="who-we-are-img"
+              data-aos="fade-up-right"
+              data-aos-duration="1500"
+            >
+              <img src="./assets/who-we-are-img1.png" alt="who-we-are-img1" />
+              <div class="small-who-we-are-img">
+                <img src="./assets/who-we are-img2.png" alt="who-we-are-img2" />
+              </div>
+              <div class="blue-box">
+                <p class="blue-box-heading">200+</p>
+                <p class="blue-box-description">Company Trust Us</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-2">
+            <div class="content">
+              <p class="subtitle">Who We Are</p>
+              <h2 class="subheading">
+                The Real Estate Company You Can Trust To Keep It Real
+              </h2>
+              <p class="description">
+                Lorem ipsum dolor sit amet consectetur. At ut aliquam tempor
+                risus ac massa sed. Dignissim cursus mattis lectus nunc tempus
+                adipiscing nulla a justo. Orci ut maecenas varius dui volutpat
+              </p>
+              <div class="experience">
+                <p class="experience-heading">15 Years Of Experince</p>
+                <p class="experience-description">
+                  Lorem ipsum dolor sit amet consectetur.
+                </p>
+              </div>
+              <div class="main-icon-div">
+                <div class="icon">
+                  <div class="icon-img">
+                    <img src="./assets/icon1.png" alt="icon1" />
+                  </div>
+                  <div class="icon-content">
+                    <p
+                      class="icon-heading count-up icon-heading"
+                      data-target="15000"
+                    >
+                      0
+                    </p>
+                    <p class="icon-description">Trusted Customer</p>
+                  </div>
+                </div>
+                <div class="icon">
+                  <div class="icon-img">
+                    <img src="./assets/icon2.png" alt="icon2" />
+                  </div>
+                  <div class="icon-content">
+                    <p
+                      class="icon-heading count-up icon-heading"
+                      data-target="20000"
+                    >
+                      0
+                    </p>
+                    <p class="icon-description">Houses Sold</p>
+                  </div>
+                </div>
+                <div class="icon">
+                  <div class="icon-img">
+                    <img src="./assets/icon3.png" alt="icon3" />
+                  </div>
+                  <div class="icon-content">
+                    <p
+                      class="icon-heading count-up icon-heading"
+                      data-target="75000"
+                    >
+                      0
+                    </p>
+                    <p class="icon-description">Property Listed</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Commitment section -->
+
+    <section class="commitment-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-1">
+            <div
+              class="commitment-img"
+              data-aos="fade-up-left"
+              data-aos-duration="1500"
+            >
+              <img
+                src="./assets/Our-commitment-img.png"
+                alt="Our-commitment-img"
+              />
+            </div>
+          </div>
+          <div class="col-2">
+            <div class="content">
+              <p class="subtitle">Our Commitment</p>
+              <h2 class="subheading">Because a Home Can Change Everything</h2>
+              <p class="description">
+                Lorem ipsum dolor sit amet consectetur. At ut aliquam tempor
+                risus ac massa sed. Dignissim cursus mattis lectus nunc.
+              </p>
+              <div class="aspects">
+                <div>
+                  <p class="aspects-heading">Our Vision</p>
+                  <p class="aspects-description">
+                    Lorem ipsum dolor sit amet consectetur. At ut aliquam tempor
+                    risus ac massa sed. Dignissim cursus mattis.
+                  </p>
+                </div>
+                <div>
+                  <p class="aspects-heading">Our Mission</p>
+                  <p class="aspects-description">
+                    Lorem ipsum dolor sit amet consectetur. At ut aliquam tempor
+                    risus ac massa sed. Dignissim cursus mattis.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- team section -->
+
+    <section class="teams-section">
+      <div class="teams-wrapper">
+        <div class="container">
+          <p class="subtitle">Professional Experts</p>
+          <h2 class="subheading">Meet Our Real Estate Team</h2>
+          <div class="row">
+            <div class="col-7">
+              <div
+                class="team-card1 team-card"
+                data-aos="flip-left"
+                data-aos-duration="1500"
+              >
+                <div class="details">
+                  <div class="detail">
+                    <p class="name">Michel Smith</p>
+                    <p class="designation">Property Expert</p>
+                  </div>
+                  <div class="call-btn">
+                    <img src="./assets/call-btn.png" alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-7">
+              <div
+                class="team-card2 team-card"
+                data-aos="flip-right"
+                data-aos-duration="1500"
+              >
+                <div class="details">
+                  <div class="detail">
+                    <p class="name">Lissa Mormont</p>
+                    <p class="designation">Property Expert</p>
+                  </div>
+                  <div class="call-btn">
+                    <img src="./assets/call-btn.png" alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-7">
+              <div
+                class="team-card3 team-card"
+                data-aos="flip-left"
+                data-aos-duration="1500"
+              >
+                <div class="details">
+                  <div class="detail">
+                    <p class="name">Tony Hemsworth</p>
+                    <p class="designation">Property Expert</p>
+                  </div>
+                  <div class="call-btn">
+                    <img src="./assets/call-btn.png" alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-7">
+              <div
+                class="team-card4 team-card"
+                data-aos="flip-right"
+                data-aos-duration="1500"
+              >
+                <div class="details">
+                  <div class="detail">
+                    <p class="name">Jack Rozer</p>
+                    <p class="designation">Property Expert</p>
+                  </div>
+                  <div class="call-btn">
+                    <img src="./assets/call-btn.png" alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper teamSwiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="team-card1 team-card">
+                  <div class="details">
+                    <div class="detail">
+                      <p class="name">Michel Smith</p>
+                      <p class="designation">Property Expert</p>
+                    </div>
+                    <div class="call-btn">
+                      <img src="./assets/call-btn.png" alt="" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="team-card2 team-card">
+                  <div class="details">
+                    <div class="detail">
+                      <p class="name">Lissa Mormont</p>
+                      <p class="designation">Property Expert</p>
+                    </div>
+                    <div class="call-btn">
+                      <img src="./assets/call-btn.png" alt="" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="team-card3 team-card">
+                  <div class="details">
+                    <div class="detail">
+                      <p class="name">Tony Hemsworth</p>
+                      <p class="designation">Property Expert</p>
+                    </div>
+                    <div class="call-btn">
+                      <img src="./assets/call-btn.png" alt="" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="team-card4 team-card">
+                  <div class="details">
+                    <div class="detail">
+                      <p class="name">Jack Rozer</p>
+                      <p class="designation">Property Expert</p>
+                    </div>
+                    <div class="call-btn">
+                      <img src="./assets/call-btn.png" alt="" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- trusted companies section -->
+    <section class="trusted-companies-section">
+      <div class="container">
+        <h3>Trusted by 200+ Companies</h3>
+        <div class="scroll-wrapper">
+          <div class="trusted-company-logo" style="--i: 1">
+            <img src="./assets/company1.png" alt="company1" />
+          </div>
+          <div class="trusted-company-logo" style="--i: 2">
+            <img src="./assets/company2.png" alt="company2" />
+          </div>
+          <div class="trusted-company-logo" style="--i: 3">
+            <img src="./assets/company3.png" alt="company3" />
+          </div>
+          <div class="trusted-company-logo" style="--i: 4">
+            <img src="./assets/company4.png" alt="company4" />
+          </div>
+          <div class="trusted-company-logo" style="--i: 5">
+            <img src="./assets/company5.png" alt="company5" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- newsletter section -->
+
+    <section class="newsletter-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-6">
+            <div class="newsletter-content">
+              <h2 class="subheading">
+                Newsletter To Get Updated The Latest News
+              </h2>
+            </div>
+          </div>
+          <div class="col-6">
+            <form action="/" class="email">
+              <input
+                type="email"
+                name="email"
+                id="email"
+                placeholder="Enter Your Email"
+                aria-label="Email"
+                required
+              />
+              <button type="submit" class="submit-btn">Subscribe</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+    <hr />
+
+    <!-- footer section -->
+
+    <footer>
+      <div class="container">
+        <div class="row">
+          <div class="footer-div-1">
+            <div class="footer-logo">
+              <a href="./index.html">
+                <img src="./assets/verospace-logo.png" alt="verospace-logo" />
+              </a>
+            </div>
+            <p>
+              Lorem ipsum dolor sit amet consectetur. Pharetra ornare aliquet
+              nunc dui in scelerporttitor. Proin ullamcorper.
+            </p>
+            <div class="social-media-icon">
+              <a class="social-media-icon1" href="#"
+                ><img src="./assets/facebook.png" alt="facebook"
+              /></a>
+              <a class="social-media-icon2" href="#"
+                ><img src="./assets/twitter.png" alt="twitter"
+              /></a>
+              <a class="social-media-icon3" href="#"
+                ><img src="./assets/instagram.png" alt="instagram"
+              /></a>
+              <a class="social-media-icon4" href="#"
+                ><img src="./assets/youtube.png" alt="youtube"
+              /></a>
+            </div>
+          </div>
+          <span class="footer-divider"></span>
+          <div class="footer-div-2">
+            <p class="footer-heading">Useful Links</p>
+            <ul>
+              <li><a href="./index.html">Home</a></li>
+              <li><a href="./about.html">About us</a></li>
+              <li><a href="./properties.html">Properties</a></li>
+              <li><a href="./contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-div-3">
+            <p class="footer-heading">Our Properties</p>
+            <div class="property-images">
+              <div class="property-images1">
+                <a href="./propertydetails.html"
+                  ><img src="./assets/property1.png" alt="property1"
+                /></a>
+                <a href="./propertydetails.html">
+                  <img src="./assets/property2.png" alt="property2"
+                /></a>
+                <a href="./propertydetails.html">
+                  <img src="./assets/property3.png" alt="property3"
+                /></a>
+                <a href="./propertydetails.html">
+                  <img src="./assets/property4.png" alt="property4"
+                /></a>
+              </div>
+              <div class="property-images2">
+                <a href="./propertydetails.html">
+                  <img src="./assets/property5.png" alt="property5"
+                /></a>
+                <a href="./propertydetails.html">
+                  <img src="./assets/property6.png" alt="property6"
+                /></a>
+                <a href="./propertydetails.html">
+                  <img src="./assets/property7.png" alt="property7"
+                /></a>
+                <a href="./propertydetails.html">
+                  <img src="./assets/property8.png" alt="property8"
+                /></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <hr />
+
+    <!-- copyright section -->
+
+    <section class="copyright-section">
+      <div class="container">
+        <div class="row">
+          <a class="copyright-content" href="#">
+            Copyright © 2024 VeroSpace, All rights reserved
+          </a>
+          <div class="terms">
+            <a href="#">Term of Service</a>
+            <a href="#">Privacy Policy</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+      integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+      let swiperInstance;
+
+      function initSwiper() {
+        if (window.innerWidth <= 768 && !swiperInstance) {
+          swiperInstance = new Swiper(".teamSwiper", {
+            slidesPerView: 1,
+            spaceBetween: 20,
+            loop: true,
+            pagination: {
+              el: ".swiper-pagination",
+              clickable: true,
+            },
+            autoplay: {
+              delay: 3000,
+              disableOnInteraction: false,
+            },
+          });
+        } else if (window.innerWidth > 768 && swiperInstance) {
+          swiperInstance.destroy(true, true);
+          swiperInstance = null;
+        }
+      }
+
+      window.addEventListener("load", initSwiper);
+      window.addEventListener("resize", initSwiper);
+    </script>
+
+    <script src="./js/index.js"></script>
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Verospace</title>
+    <link
+      rel="shortcut icon"
+      href="./assets/verospace-favicon.png"
+      type="image/x-icon"
+    />
+    <!-- Swiper CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="./css/propertydetails.css" />
+    <!-- AOS Link -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Header Section -->
+    <header>
+      <div class="container">
+        <nav>
+          <div class="nav-links">
+            <ul>
+              <li><a href="./index.html">Home</a></li>
+              <li><a href="./about.html">About us</a></li>
+              <li><a href="./properties.html">Properties</a></li>
+            </ul>
+          </div>
+          <div class="sm-screen-navbar-brand">
+            <a href="./index.html"
+              ><img src="./assets/verospace-logo.png" alt="verospace-logo"
+            /></a>
+          </div>
+          <div class="ham"><span></span><span></span><span></span></div>
+          <div class="nav-right">
+            <div class="navbar-brand">
+              <a href="./index.html"
+                ><img src="./assets/verospace-logo.png" alt="verospace-logo"
+              /></a>
+            </div>
+            <ul class="smscreen-nav-links">
+              <li><a href="./index.html">Home</a></li>
+              <li><a href="./about.html">About us</a></li>
+              <li><a href="./properties.html">Properties</a></li>
+            </ul>
+            <div class="nav-btn">
+              <a class="contact-us" href="./contact.html">Contact us</a>
+              <button type="button" id="openModal" class="login">LOGIN</button>
+              <div class="modal-overlay" id="modalOverlay">
+                <div class="modal">
+                  <div class="login-container">
+                    <h2>User Login</h2>
+                    <p class="login-subtitle">
+                      Hey, enter your detail to get login<br />to your account
+                    </p>
+
+                    <form action="/">
+                      <input
+                        type="text"
+                        name="name"
+                        id="name"
+                        placeholder="username"
+                        aria-label="Username"
+                        required
+                      />
+                      <input
+                        type="password"
+                        name="password"
+                        id="password"
+                        placeholder="password"
+                        aria-label="password"
+                        required
+                      />
+                      <div class="forgot-password">
+                        <a href="#">Forgot password?</a>
+                      </div>
+                      <button type="submit">Login</button>
+                    </form>
+
+                    <p class="create-account">
+                      You don’t have an account?
+                      <a href="#">Create an account</a>
+                    </p>
+                    <button type="button" id="closeModal">Close</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!--Hero section -->
+
+    <section class="hero-section">
+      <div class="hero-wrapper">
+        <div class="container">
+          <div class="hero-content">
+            <h1><span class="letter">P</span>roperties</h1>
+            <div class="hero-description">
+              <a href="./index.html">Home</a>
+              <img src="./assets/arrow-right-thin.png" alt="arrow-right" />
+              <a href="./propertydetails.html">Property Detail</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- villa details -->
+
+    <section class="villa-details-section">
+      <div class="container">
+        <div class="property-info-box">
+          <div class="info-item">
+            <img src="./assets/ph_building-apartment.png" alt="ph_building-apartment" />
+            <p class="label">Property Type</p>
+            <p class="value">Villa</p>
+          </div>
+          <div class="info-item">
+            <img src="./assets/material-symbols_king-bed-outline.png" alt="material-symbols_king-bed-outline" />
+            <p class="label">No of Bedrooms</p>
+            <p class="value">3 Beds</p>
+          </div>
+          <div class="info-item">
+            <img src="./assets/bx_bath.png" alt="bx_bath" />
+            <p class="label">No of Bathrooms</p>
+            <p class="value">4 Baths</p>
+          </div>
+          <div class="info-item">
+            <img src="./assets/bx_area.png" alt="bx_area" />
+            <p class="label">Spacious Life</p>
+            <p class="value">1500 Sq</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="small-screen-property-section">
+      <div class="container">
+        <div class="property-info-box1">
+          <div class="info-item">
+            <img src="./assets/ph_building-apartment.png" alt="ph_building-apartment" />
+            <p class="label">Property Type</p>
+            <p class="value">Villa</p>
+          </div>
+          <div class="info-item">
+            <img src="./assets/material-symbols_king-bed-outline.png" alt="material-symbols_king-bed-outline" />
+            <p class="label">No of Bedrooms</p>
+            <p class="value">3 Beds</p>
+          </div>
+          <div class="info-item">
+            <img src="./assets/bx_bath.png" alt="bx_bath" />
+            <p class="label">No of Bathrooms</p>
+            <p class="value">4 Baths</p>
+          </div>
+          <div class="info-item">
+            <img src="./assets/bx_area.png" alt="bx_area" />
+            <p class="label">Spacious Life</p>
+            <p class="value">1500 Sq</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobha villa section -->
+
+    <section class="sobha-villa-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-11">
+            <div class="sobha-villa-content">
+              <p class="sobha-villa-location">
+                <img src="./assets/location.png" alt="" />Musterstrase 17, 10117
+                Berlin, Germany
+              </p>
+              <h2>Sobha Heartland Villa</h2>
+              <p class="sobha-villa-description1">
+                Lorem ipsum dolor sit amet consectetur. Ac scelerisque mauris
+                enim ut massa turpis donec sem ac. Vulputate tortor turpis
+                turpis sit nulla ut vel ipsum. Enim sed eu aliquam donec
+              </p>
+              <p class="sobha-villa-description2">
+                ullamcorper massa nec aliquet malesuada risus. Eget vitae felis
+                faucibus proin morbi sed. Vitae posuere dolor eget vestibulum
+              </p>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="sobha-villa-img">
+              <div class="sobha-villa-img1" data-aos="flip-left">
+                <img
+                  src="./assets/sobha-villa-img1.png"
+                  alt="sobha-villa-img"
+                />
+                <img
+                  src="./assets/sobha-villa-img2.png"
+                  alt="sobha-villa-img2"
+                />
+              </div>
+              <div class="sobha-villa-img2" data-aos="flip-right">
+                <img
+                  src="./assets/sobha-villa-img3.png"
+                  alt="sobha-villa-img3"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Floor plan section -->
+
+    <section class="floor-plan-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-13">
+            <p class="floor-plan-heading">Floor Plan</p>
+            <div class="floor-plan-img" data-aos="fade-up-right">
+              <img src="./assets/floor-plan-img.png" alt="floor-plan-img" />
+            </div>
+          </div>
+          <div class="col-14">
+            <p class="floor-plan-heading">Amenities</p>
+            <form action="/" class="checkbox-section">
+              <div class="Amenities1">
+                <label for="parkinglot">
+                  <input
+                    type="checkbox"
+                    name="parkinglot"
+                    id="parkinglot"
+                    checked
+                  />
+                  Parking Lot</label
+                >
+                <label for="wifi"
+                  ><input type="checkbox" name="wifi" id="wifi" checked />
+                  Wi-Fi</label
+                >
+                <label for="gym"
+                  ><input type="checkbox" name="gym" id="gym" checked />
+                  Gym</label
+                >
+                <label for="elevator"
+                  ><input
+                    type="checkbox"
+                    name="elevator"
+                    id="elevator"
+                    checked
+                  />
+                  Elevator</label
+                >
+                <label for="airconditioning"
+                  ><input
+                    type="checkbox"
+                    name="airconditioning"
+                    id="airconditioning"
+                  />
+                  Air Conditioning</label
+                >
+              </div>
+              <div class="Amenities2">
+                <label for="balcony"
+                  ><input type="checkbox" name="balcony" id="balcony" checked />
+                  Balcony</label
+                >
+                <label for="oceanview"
+                  ><input type="checkbox" name="oceanview" id="oceanview" />
+                  Ocean View</label
+                >
+                <label for="hospital"
+                  ><input
+                    type="checkbox"
+                    name="hospital"
+                    id="hospital"
+                    checked
+                  />
+                  Near Hospital</label
+                >
+                <label for="petfriendly"
+                  ><input type="checkbox" name="petfriendly" id="petfriendly" />
+                  Pet Friendly</label
+                >
+                <label for="bathtub"
+                  ><input type="checkbox" name="bathtub" id="bathtub" />
+                  Bathtub</label
+                >
+              </div>
+              <div class="Amenities3">
+                <label for="lawn"
+                  ><input type="checkbox" name="lawn" id="lawn" /> Lawn</label
+                >
+                <label for="fireplace"
+                  ><input
+                    type="checkbox"
+                    name="fireplace"
+                    id="fireplace"
+                    checked
+                  />
+                  Fireplace</label
+                >
+                <label for="laundry"
+                  ><input type="checkbox" name="laundry" id="laundry" checked />
+                  Laundry</label
+                >
+                <label for="furnished"
+                  ><input type="checkbox" name="furnished" id="furnished" />
+                  Furnished</label
+                >
+                <label for="firesafetysystem"
+                  ><input
+                    type="checkbox"
+                    name="firesafetysystem"
+                    id="firesafetysystem"
+                    checked
+                  />
+                  Fire Safety System</label
+                >
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="get-in-touch-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-9">
+            <div class="form-container">
+              <form action="/" class="contact-form">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="fname">First Name</label>
+                    <input
+                      type="text"
+                      name="fname"
+                      id="fname"
+                      placeholder="First Name"
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label for="lname">Last Name</label>
+                    <input
+                      type="text"
+                      name="lname"
+                      id="lname"
+                      placeholder="Last name"
+                    />
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="phone">Phone</label>
+                    <input
+                      type="text"
+                      name="phone"
+                      id="phone"
+                      placeholder="Phone Number"
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label for="email">Email</label>
+                    <input
+                      type="email"
+                      name="email"
+                      id="email"
+                      placeholder="Email Address"
+                    />
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group full-width">
+                    <label for="message">Massage</label>
+                    <textarea
+                      rows="5"
+                      name="message"
+                      id="message"
+                      placeholder="Massage"
+                    ></textarea>
+                  </div>
+                </div>
+
+                <div class="form-row center">
+                  <button type="submit" class="submit-btn">Send Message</button>
+                </div>
+              </form>
+            </div>
+          </div>
+          <div class="col-8">
+            <div class="content">
+              <p class="subtitle">Get In Touch</p>
+              <h2 class="subheading">How We Can Help You?</h2>
+              <p class="description">
+                Lorem ipsum dolor sit amet consectetur. Turpis faucibus nulla
+                vestibulum dolor. Dictum.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newly Listed Properties section -->
+
+    <section class="newproperties-section">
+      <div class="properties-wrapper">
+        <div class="container">
+          <div class="newproperty-content">
+            <div class="newproperty-content-header">
+              <p class="subtitle">Recently Added</p>
+              <h2 class="subheading">Explore Our Newly Listed Properties</h2>
+            </div>
+            <div class="all-listing-btn">
+              <a href="#">ALL LISTING</a>
+            </div>
+          </div>
+          <div class="row">
+            <div class="properties-section-cards swiper properties-swiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <div
+                    class="properties-section-card"
+                    data-aos="flip-left"
+                    data-aos-duration="1500"
+                  >
+                    <div class="property-section-card-img">
+                      <img src="./assets/listed-properties1.png" alt="listed-properties1" />
+                    </div>
+                    <div class="txt-overlay">
+                      <div class="txt-overlay-row1">
+                        <h3>Sobha Heartland Villa</h3>
+                        <div class="rating">
+                          <div class="rating-icon">
+                            <img src="./assets/property-stars.png" alt="property-stars" />
+                          </div>
+                          <span>4.8</span>
+                        </div>
+                      </div>
+                      <div class="txt-overlay-row2">
+                        <div class="location">
+                          <div class="location-icon">
+                            <img src="./assets/location.png" alt="location" />
+                          </div>
+                          <span>Berlin, Germany</span>
+                        </div>
+                        <a href="#" class="detail-btn">Detail</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div
+                    class="properties-section-card"
+                    data-aos="flip-right"
+                    data-aos-duration="1500"
+                  >
+                    <div class="property-section-card-img">
+                      <img src="./assets/listed-properties2.png" alt="listed-properties2" />
+                    </div>
+                    <div class="txt-overlay">
+                      <div class="txt-overlay-row1">
+                        <h3>Hillside Haven</h3>
+                        <div class="rating">
+                          <div class="rating-icon">
+                            <img src="./assets/property-stars.png" alt="property-stars" />
+                          </div>
+                          <span>4.8</span>
+                        </div>
+                      </div>
+                      <div class="txt-overlay-row2">
+                        <div class="location">
+                          <div class="location-icon">
+                            <img src="./assets/location.png" alt="location" />
+                          </div>
+                          <span>Genoa, Italy</span>
+                        </div>
+                        <a href="#" class="detail-btn">Detail</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div
+                    class="properties-section-card"
+                    data-aos="flip-left"
+                    data-aos-duration="1500"
+                  >
+                    <div class="property-section-card-img">
+                      <img src="./assets/listed-properties3.png" alt="listed-properties3" />
+                    </div>
+                    <div class="txt-overlay">
+                      <div class="txt-overlay-row1">
+                        <h3>Island Paradise Villa</h3>
+                        <div class="rating">
+                          <div class="rating-icon">
+                            <img src="./assets/property-stars.png" alt="property-stars" />
+                          </div>
+                          <span>4.8</span>
+                        </div>
+                      </div>
+                      <div class="txt-overlay-row2">
+                        <div class="location">
+                          <div class="location-icon">
+                            <img src="./assets/location.png" alt="location" />
+                          </div>
+                          <span>Paris, France</span>
+                        </div>
+                        <a href="#" class="detail-btn">Detail</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div
+                    class="properties-section-card"
+                    data-aos="flip-right"
+                    data-aos-duration="1500"
+                  >
+                    <div class="property-section-card-img">
+                      <img src="./assets/listed-properties4.png" alt="listed-properties4" />
+                    </div>
+                    <div class="txt-overlay">
+                      <div class="txt-overlay-row1">
+                        <h3>Emerald Coast Manor</h3>
+                        <div class="rating">
+                          <div class="rating-icon">
+                            <img src="./assets/property-stars.png" alt="property-stars" />
+                          </div>
+                          <span>4.8</span>
+                        </div>
+                      </div>
+                      <div class="txt-overlay-row2">
+                        <div class="location">
+                          <div class="location-icon">
+                            <img src="./assets/location.png" alt="location" />
+                          </div>
+                          <span>Lyon, France</span>
+                        </div>
+                        <a href="#" class="detail-btn">Detail</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div
+                    class="properties-section-card"
+                    data-aos="flip-left"
+                    data-aos-duration="1500"
+                  >
+                    <div class="property-section-card-img">
+                      <img src="./assets/listed-properties1.png" alt="listed-properties1" />
+                    </div>
+                    <div class="txt-overlay">
+                      <div class="txt-overlay-row1">
+                        <h3>Sobha Heartland Villa</h3>
+                        <div class="rating">
+                          <div class="rating-icon">
+                            <img src="./assets/property-stars.png" alt="property-stars" />
+                          </div>
+                          <span>4.8</span>
+                        </div>
+                      </div>
+                      <div class="txt-overlay-row2">
+                        <div class="location">
+                          <div class="location-icon">
+                            <img src="./assets/location.png" alt="location" />
+                          </div>
+                          <span>Berlin, Germany</span>
+                        </div>
+                        <a href="#" class="detail-btn">Detail</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- newsletter section -->
+
+    <section class="newsletter-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-6">
+            <div class="newsletter-content">
+              <h2 class="subheading">
+                Newsletter To Get Updated The Latest News
+              </h2>
+            </div>
+          </div>
+          <div class="col-6">
+            <form action="/" class="email">
+              <input
+                type="email"
+                name="email"
+                id="email"
+                placeholder="Enter Your Email"
+                aria-label="Email"
+              />
+              <button type="submit" class="submit-btn">Subscribe</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+    <hr />
+
+    <!-- footer section -->
+
+    <footer>
+      <div class="container">
+        <div class="row">
+          <div class="footer-div-1">
+            <div class="footer-logo">
+              <a href="./index.html">
+                <img src="./assets/verospace-logo.png" alt="verospace-logo" />
+              </a>
+            </div>
+            <p>
+              Lorem ipsum dolor sit amet consectetur. Pharetra ornare aliquet
+              nunc dui in scelerporttitor. Proin ullamcorper.
+            </p>
+            <div class="social-media-icon">
+              <a class="social-media-icon1" href="#"
+                ><img src="./assets/facebook.png" alt="facebook"
+              /></a>
+              <a class="social-media-icon2" href="#"
+                ><img src="./assets/twitter.png" alt="twitter"
+              /></a>
+              <a class="social-media-icon3" href="#"
+                ><img src="./assets/instagram.png" alt="instagram"
+              /></a>
+              <a class="social-media-icon4" href="#"
+                ><img src="./assets/youtube.png" alt="youtube"
+              /></a>
+            </div>
+          </div>
+          <span class="footer-divider"></span>
+          <div class="footer-div-2">
+            <p class="footer-heading">Useful Links</p>
+            <ul>
+              <li><a href="./index.html">Home</a></li>
+              <li><a href="./about.html">About us</a></li>
+              <li><a href="./properties.html">Properties</a></li>
+              <li><a href="./contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-div-3">
+            <p class="footer-heading">Our Properties</p>
+            <div class="property-images">
+              <div class="property-images1">
+                <a href="./propertydetails.html"
+                  ><img src="./assets/property1.png" alt="property1"
+                /></a>
+                <a href="./propertydetails.html">
+                  <img src="./assets/property2.png" alt="property2"
+                /></a>
+                <a href="./propertydetails.html">
+                  <img src="./assets/property3.png" alt="property3"
+                /></a>
+                <a href="./propertydetails.html">
+                  <img src="./assets/property4.png" alt="property4"
+                /></a>
+              </div>
+              <div class="property-images2">
+                <a href="./propertydetails.html">
+                  <img src="./assets/property5.png" alt="property5"
+                /></a>
+                <a href="./propertydetails.html">
+                  <img src="./assets/property6.png" alt="property6"
+                /></a>
+                <a href="./propertydetails.html">
+                  <img src="./assets/property7.png" alt="property7"
+                /></a>
+                <a href="./propertydetails.html">
+                  <img src="./assets/property8.png" alt="property8"
+                /></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <hr />
+
+    <!-- copyright section -->
+
+    <section class="copyright-section">
+      <div class="container">
+        <div class="row">
+          <a class="copyright-content" href="#">
+            Copyright © 2024 VeroSpace, All rights reserved
+          </a>
+          <div class="terms">
+            <a href="#">Term of Service</a>
+            <a href="#">Privacy Policy</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+      integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script src="./js/propertydetails.js"></script>
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
